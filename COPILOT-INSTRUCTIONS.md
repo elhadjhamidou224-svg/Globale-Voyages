@@ -92,6 +92,8 @@ Si le dépôt porte un autre nom (site sous `https://<utilisateur>.github.io/<de
 
 ## 6. Seule modification prévue : l'adresse du site
 
+> ✅ Fait le 6 décembre 2026 : `https://VOTRE-DOMAINE` a été remplacé par `https://elhadjhamidou224-svg.github.io/Globale-Voyages`. À refaire seulement si un nom de domaine personnalisé est ajouté.
+
 Le texte **`https://VOTRE-DOMAINE`** est un emplacement réservé. Quand l'adresse définitive est connue (ex. `https://globalevoyages.github.io` ou un domaine acheté), remplace-le **exactement**, sans barre oblique finale, dans ces fichiers :
 
 | Fichier | Où |
